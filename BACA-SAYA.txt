@@ -1,0 +1,11 @@
+Saham IDX + Berita Live (versi Vercel, semua file di folder utama)
+===================================================================
+server.js   satu-satunya fungsi Vercel: melayani halaman + semua alamat /api/...
+feed.js     pengumpul berita (34 sumber)      idx.js   data saham (Yahoo, IDX)
+index.html  tampilan      analysis.js  rumus sinyal      scan.js  pemindai saham (dipakai GitHub Actions)
+scan.json, universe.json, ipo.json   data
+.github/workflows/scan.yml   jadwal scan otomatis (folder ini wajib dari GitHub, tidak bisa dipindah)
+
+Lokal : node server.js  -> http://localhost:3000
+Vercel: push ke GitHub -> vercel.com -> Add New Project -> Deploy.
+Scan pertama: GitHub -> tab Actions -> "scan" -> Run workflow.
